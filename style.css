@@ -1,0 +1,142 @@
+body{
+    background-color: #f4f2fe !important;
+}
+
+/* all courses */
+.section-title{
+    display: block;
+    text-align: center;
+    font-weight: bolder;
+    font-size: xxx-large;
+    margin-top: 100px;
+}
+.card-container{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+}
+
+.card{
+    border-radius: 25px !important;
+    width: 450px ;
+}
+.card-img{
+    border-radius: 25px 25px 0px 0px !important;
+    /* width: 33.33333333% ; */
+}
+
+.all-course{
+    color: #DF6812;
+    font-weight: bold;
+}
+
+.card-title{
+    font-weight: bold;
+}
+
+.review{
+    display: flex;
+    align-items: center;
+}
+.review-count{
+    margin-bottom: 0px !important;
+}
+.card-review-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.review-students{
+    margin-right: 100px !important;
+    margin-bottom: 0px !important;
+}
+
+.course-fee-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: auto;
+    margin-top: 25px;
+    margin-bottom: 18px;
+}
+.course-fee{
+    font-weight: bold;
+    font-size: large;
+    margin-bottom: 0px !important;
+}
+.course-fee-btn{
+    color: rgb(171, 0, 0);
+    background-color: white;
+    font-weight: 600;
+    padding: 8px 5px !important;
+    border: 1px solid #FF7E31;
+    border-radius: 10px;
+    transition: 0.9;
+}
+.course-fee-btn:hover{
+    color: white;
+    font-weight: 600;
+    background-color: #FF7E31;
+}
+
+
+
+/* category */
+.category-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 80px;
+  margin-bottom: 80px;
+}
+
+.category-card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.category-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.category-img {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.category-img p {
+  font-size: small;
+}
+
+.category-card img {
+  width: 100%;
+}
+
+.category-card a {
+  text-decoration: none;
+  color: #0073e6;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.single-image img {
+  width: 100%;
+}
+
+.category-kit-img {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+.category-kit-img p{
+    font-size: small;
+}
